@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>電商增長策略診斷儀 | 顧問級數據分析</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 電商增長策略診斷儀</h1>
+        <p>輸入關鍵數據，立即獲取顧問級策略體檢報告。</p>
+    </header>
+
+    <main>
+        <div id="input-section">
+            <h2>📊 您的數據輸入 (請輸入近 30 天數據)</h2>
+            <form id="diagnosis-form">
+                
+                <label for="monthly_revenue">月總營收 (TWD/USD):</label>
+                <input type="number" id="monthly_revenue" required min="1000">
+
+                <label for="monthly_ad_budget">月廣告總預算 (TWD/USD):</label>
+                <input type="number" id="monthly_ad_budget" required min="0">
+
+                <label for="avg_cpa">平均獲客成本 (CPA - TWD/USD):</label>
+                <input type="number" id="avg_cpa" required min="1">
+
+                <label for="avg_page_view_duration">頁面平均停留時間 (秒):</label>
+                <input type="number" id="avg_page_view_duration" required min="5">
+
+                <label for="current_challenge_tag">目前最大的行銷痛點：</label>
+                <select id="current_challenge_tag" required>
+                    <option value="ad_ineffective">廣告成效不佳/燒錢</option>
+                    <option value="low_traffic">網站流量不足</option>
+                    <option value="poor_conversion">轉換率低/跳出率高</option>
+                    <option value="content_weak">內容文案缺乏吸引力</option>
+                </select>
+
+                <button type="submit">開始 AI 策略分析</button>
+            </form>
+        </div>
+
+        <div id="output-section" class="hidden">
+            <h2>✅ 您的專屬策略體檢報告</h2>
+            <div id="diagnosis-report">
+                </div>
+            
+            <div class="cta-block">
+                <h3>機會與突破：您的潛在增長空間極大！</h3>
+                <p>這只是初步診斷。我們已為您準備了專屬的《三週業績突破行動計畫》。</p>
+                <a href="mailto:your_email@example.com?subject=預約免費策略諮詢" class="cta-button">👉 預約 30 分鐘免費顧問諮詢</a>
+                <p class="note">我們將根據這份報告，提供您專屬的 **【高轉換率策略藍圖】**。</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>由 [您的公司名稱/品牌名] 專業數據顧問團隊驅動</p>
+    </footer>
+
+    <script src="js/calculator.js"></script>
+    <script src="js/output_generator.js"></script>
+</body>
+</html>
